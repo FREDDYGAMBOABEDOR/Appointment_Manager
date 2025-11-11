@@ -1,0 +1,9 @@
+<odoo>
+    <record id="seq_appointment" model="ir.sequence">
+        <field name="name">Appointment Sequence</field>
+        <field name="code">appointment.seq</field>
+        <field name="prefix">APT</field>
+        <field name="padding">4</field>
+        <field name="number_next">1</field>
+    </record>
+</odoo>
